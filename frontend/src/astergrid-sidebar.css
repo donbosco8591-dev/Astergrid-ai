@@ -1,0 +1,48 @@
+/* Astergrid v2 desktop navigation. The small-screen drawer stays independent. */
+.ag-panel-switch {
+  display: none;
+  color: var(--dm-sub);
+  border: 1px solid var(--dm-edge);
+  background: var(--dm-card);
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  width: 38px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.ag-panel-switch:is(:hover, :focus-visible) {
+  color: var(--dm-link);
+  border-color: var(--dm-line);
+  background: var(--dm-soft);
+}
+@media screen and (min-width: 64rem) {
+  .ag-panel-switch { display: inline-flex; }
+  #ag-navigation nav { scrollbar-width: thin; }
+  #ag-navigation nav button { cursor: pointer; }
+  #ag-navigation nav button svg { flex-shrink: 0; }
+  #ag-navigation[data-compact=true] { width: 5rem; }
+  #ag-navigation[data-compact=true] + main { margin-left: 5rem; }
+  #ag-navigation[data-compact=true] > [data-brand] {
+    padding-inline: 0;
+    justify-content: center;
+  }
+  #ag-navigation[data-compact=true] > [data-brand] > div:nth-child(2),
+  #ag-navigation[data-compact=true] > p,
+  #ag-navigation[data-compact=true] > nav button > .ag-nav-text,
+  #ag-navigation[data-compact=true] > nav + div { display: none; }
+  #ag-navigation[data-compact=true] nav { padding-inline: .7rem; }
+  #ag-navigation[data-compact=true] nav button {
+    justify-content: center;
+    padding-inline: 0;
+    min-height: 44px;
+  }
+  #ag-navigation[data-compact=true] nav button[aria-current=page] {
+    box-shadow: inset 3px 0 var(--dm-link);
+  }
+}
+@media screen and (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+  #ag-navigation {transition: width .18s ease;}
+  #ag-navigation + main {transition: margin-left .18s ease;}
+  .ag-panel-switch { transition: color .15s, border-color .15s, background-color .15s; }
+}

@@ -1,0 +1,38 @@
+/* Small-screen spacing and navigation, shared by both display themes. */
+.ag-swipe-note { display: none; }
+.ag-has-tap-chart:has(.ag-count-chart) + .ag-histogram-note { display: none; }
+@media screen and (max-width: 767px) {
+  #root .ag-workspace-content { padding-inline: 14px; padding-block: 18px; min-width: 0; }
+  .ag-dashboard-hero { padding: 22px; }
+  .ag-dashboard-hero h2 { font-size: clamp(24px, 6.8vw, 30px); line-height: 1.25; }
+  .ag-dashboard-hero > div:last-child { margin-top: 22px; gap: 8px; }
+  .ag-dashboard-hero button { min-height: 44px; padding-inline: 13px; }
+  #root .ag-metric-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  #root .ag-metric-grid > div { min-width: 0; padding: 14px; border-radius: 14px; overflow-wrap: anywhere; }
+  .ag-metric-grid > div > svg { margin-bottom: 9px; width: 21px; height: 21px; }
+  .ag-metric-grid > div > h3 { font-size: clamp(18px,5.2vw,24px); line-height: 1.2; }
+  .ag-metric-grid > div > p { line-height: 1.4; }
+  #root main select { min-height: 44px; max-width: 100%; font-size: 16px; }
+  #root main input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]) {
+    max-width: 100%; font-size: 16px;
+  }
+  #root header button[aria-label="Open menu"], #ag-navigation button[aria-label="Close menu"] {
+    min-width: 44px; min-height: 44px; display: inline-flex; justify-content: center; align-items: center;
+  }
+  #ag-navigation nav button { min-height: 44px; }
+  .ag-swipe-table {
+    max-width: 100%; overscroll-behavior-inline: contain; scrollbar-width: thin;
+  }
+  .ag-swipe-note {
+    display: block; position: sticky; left: 0; width: fit-content; max-width: 100%;
+    color: var(--dm-sub,#94a3b8); padding: 2px 2px 10px; font-size: 12px; line-height: 1.4;
+  }
+  .ag-swipe-table table th:first-child,
+  .ag-swipe-table table td:first-child {
+    position: sticky; left: 0; z-index: 1; background: var(--dm-card,#101827);
+    box-shadow: 1px 0 var(--dm-edge,#334155);
+    max-width: 8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .ag-swipe-table table thead th:first-child { background: var(--dm-faint,#1e293b); z-index: 2; }
+  .ag-swipe-table table th,.ag-swipe-table table td { padding-inline: 10px; }
+}

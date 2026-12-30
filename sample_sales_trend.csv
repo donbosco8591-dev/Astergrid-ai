@@ -1,0 +1,13 @@
+Order_ID,Date,Product,City,Quantity,Revenue
+101,2026-01-05,Laptop,Mumbai,2,20000
+102,2026-01-20,Mobile,Pune,3,25000
+103,2026-02-10,Laptop,Delhi,4,30000
+104,2026-02-25,Mobile,Mumbai,2,22000
+105,2026-03-05,Laptop,Pune,5,40000
+106,2026-03-20,Mobile,Delhi,3,45000
+107,2026-04-05,Laptop,Mumbai,4,35000
+108,2026-04-20,Mobile,Pune,5,33000
+109,2026-05-05,Laptop,Delhi,3,32000
+110,2026-05-20,Mobile,Mumbai,4,30000
+111,2026-06-05,Laptop,Pune,6,50000
+112,2026-06-20,Mobile,Delhi,5,60000

@@ -1,0 +1,40 @@
+.ag-count-chart {
+  min-width: 0; max-width: 100%; color: var(--dm-ink,inherit);
+  font-variant-numeric: tabular-nums; font-size: 14px;
+}
+.ag-count-scroll {
+  overflow-x: auto; overscroll-behavior-inline: contain;
+  max-width: 100%; scrollbar-width: thin;
+}
+.ag-count-bars {
+  display: flex; min-width: 100%; width: max-content;
+  height: 210px; padding: 4px 1px 0;
+}
+.ag-count-bars > button {
+  appearance: none; background: transparent; border: none; cursor: pointer;
+  border-radius: 9px; padding: 0; min-width: var(--ag-slot); flex: 1 0 var(--ag-slot);
+  width: var(--ag-slot); color: inherit; font: inherit; text-align: center;
+  display: grid; grid-template-rows: minmax(0,1fr) 34px; touch-action: manipulation;
+}
+.ag-count-bars > button:is(:hover,[aria-pressed=true]) { background-color: var(--dm-soft,#8882); }
+#root .ag-count-bars > button:focus-visible {outline-offset: -2px}
+.ag-count-track {
+  display: flex; flex-direction: column; justify-content: end; align-items: center;
+  min-height: 0; min-width: 0; border-bottom: 1px solid var(--dm-edge,#64748b);
+}
+.ag-count-track strong {font-size:14px;line-height:24px;font-weight:650;white-space:nowrap}
+.ag-count-fill {display:block;flex:none;width:70%;max-width:64px;border-radius:6px 6px 0 0}
+.ag-count-label {
+  display:block; min-width:0; font-size:13px; line-height:30px; padding:0 3px;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.ag-count-bars [aria-pressed=true] .ag-count-label {font-weight:700;color:var(--dm-link,inherit)}
+.ag-count-status {
+  margin-top:8px; background:var(--dm-soft,#8882); border:1px solid var(--dm-line,#8884);
+  border-radius:10px; padding:10px 12px; display:flex; flex-wrap:wrap; justify-content:space-between;
+  align-items:center; gap:4px 10px; min-height:44px; overflow-wrap:anywhere;
+}
+.ag-count-status strong {color:var(--dm-link,inherit);font-weight:650}
+.ag-count-status span:only-child {font-size:13px;color:var(--dm-sub,inherit)}
+/* Let long labels use extra space without covering the chart summary. */
+.ag-has-tap-chart:has(.ag-count-chart) {height:auto;min-width:0}

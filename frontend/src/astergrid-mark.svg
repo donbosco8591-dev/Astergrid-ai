@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+<title>Astergrid AI</title>
+<defs>
+  <linearGradient id="titanium" x1="51" y1="27" x2="76" y2="18" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#758095"/><stop offset=".18" stop-color="#b1c1dd"/><stop offset=".49" stop-color="#faffff"/>
+    <stop offset=".69" stop-color="#d7deff"/><stop offset=".86" stop-color="#b3b4d0"/><stop offset="1" stop-color="#727c96"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="53" y1="8" x2="75" y2="39" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#575c74"/><stop offset=".48" stop-color="#c8d0e2"/><stop offset=".65" stop-color="#e8edff"/><stop offset="1" stop-color="#6b7293"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="55" y1="3" x2="71" y2="44" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#f5f8ff"/><stop offset=".6" stop-color="#939eba"/><stop offset="1" stop-color="#433e64"/>
+  </linearGradient>
+  <path id="beam" d="M58 3H70L74 7V38L70 42H58L54 38V7Z" stroke="url(#edge)" stroke-width="1.4" stroke-linejoin="round"/>
+  <linearGradient id="amethyst" x1="86" y1="10" x2="118" y2="42" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ba8aff"/><stop offset=".36" stop-color="#5221fa"/><stop offset=".5" stop-color="#f9eaff"/><stop offset=".53" stop-color="#9643ff"/><stop offset="1" stop-color="#2a088e"/>
+  </linearGradient>
+</defs>
+<g fill="url(#titanium)">
+  <use href="#beam"/><use href="#beam" transform="rotate(90 64 64)"/><use href="#beam" transform="rotate(180 64 64)"/><use href="#beam" transform="rotate(270 64 64)"/>
+</g>
+<g fill="url(#metal)">
+  <use href="#beam" transform="rotate(135 64 64)"/><use href="#beam" transform="rotate(225 64 64)"/><use href="#beam" transform="rotate(315 64 64)"/>
+</g>
+<rect x="86" y="10" width="32" height="32" rx="3" fill="url(#amethyst)" stroke="#a36aff" stroke-width="1.5"/>
+<path d="M88 11H116L110 17H94Z" fill="#cf9fff"/>
+<path d="M117 12V40L110 34V18Z" fill="#4011bf"/>
+<path d="M116 41H88L94 35H110Z" fill="#7638ff"/>
+<path d="M87 40V12L94 18V34Z" fill="#621cf0"/>
+</svg>
